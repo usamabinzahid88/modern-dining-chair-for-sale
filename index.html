@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Dream Decor Springfield | Dining Chairs & Furniture Shop – Springfield, MA</title>
+<meta name="description" content="Dream Decor is a family-owned furniture showroom offering affordable dining chairs and furniture since 2007. Serving Massachusetts and Connecticut with stylish dining room sets, chairs, and more."/>
+<meta name="keywords" content="Dream Decor Furniture, Online furniture Shop, dining chair set Springfield MA, dining room furniture Massachusetts"/>
+<link rel="icon" href="https://dreamdecor.com/cdn/shop/files/Screenshot_2025-03-12_at_10.53.46_PM-removebg-preview.png?v=1741802198&width=560" type="image/png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --ivory: #faf8f5;
+    --white: #ffffff;
+    --ink: #18160f;
+    --dark: #231f14;
+    --brown: #4a3520;
+    --copper: #b5703a;
+    --copper-light: #d4894e;
+    --sand: #e8ddd0;
+    --mist: #f3ede6;
+    --sage: #7d9472;
+    --border: rgba(74,53,32,0.13);
+    --shadow: 0 6px 40px rgba(24,22,15,0.10);
+    --shadow-lg: 0 16px 70px rgba(24,22,15,0.15);
+    --t: 0.38s cubic-bezier(0.4,0,0.2,1);
+  }
+
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { font-family:'Outfit',sans-serif; background:var(--ivory); color:var(--ink); line-height:1.7; overflow-x:hidden; }
+  h1,h2,h3,h4 { font-family:'Playfair Display',serif; line-height:1.18; }
+  a { text-decoration:none; color:inherit; }
+  img { display:block; max-width:100%; }
+
+  /* ANNOUNCEMENT */
+  .ann {
+    background:var(--brown);
+    color:rgba(250,248,245,0.88);
+    text-align:center;
+    padding:9px 20px;
+    font-size:12.5px;
+    letter-spacing:0.09em;
+    font-weight:500;
+  }
+  .ann strong { color:var(--copper-light); }
+
+  /* HEADER */
+  header {
+    position:sticky; top:0; z-index:1000;
+    background:rgba(250,248,245,0.97);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--border);
+    transition:box-shadow var(--t);
+  }
+  header.scrolled { box-shadow:0 4px 28px rgba(24,22,15,0.09); }
+
+  .hdr {
+    max-width:1300px; margin:0 auto;
+    padding:0 40px;
+    display:flex; align-items:center; justify-content:space-between;
+    height:74px; gap:24px;
+  }
+
+  .logo img { height:50px; width:auto; object-fit:contain; }
+
+  nav { display:flex; gap:32px; align-items:center; }
+  nav a {
+    font-size:13.5px; font-weight:500; letter-spacing:0.04em;
+    color:var(--dark); position:relative; transition:color var(--t);
+  }
+  nav a::after {
+    content:''; position:absolute; bottom:-2px; left:0;
+    width:0; height:1.5px; background:var(--copper); transition:width var(--t);
+  }
+  nav a:hover { color:var(--copper); }
+  nav a:hover::after { width:100%; }
+
+  .hdr-right { display:flex; gap:10px; align-items:center; flex-shrink:0; }
+
+  .btn { display:inline-block; border-radius:2px; font-weight:600; letter-spacing:0.07em; text-transform:uppercase; font-size:12.5px; transition:all var(--t); cursor:pointer; }
+  .btn-solid { background:var(--copper); color:#fff; padding:11px 22px; border:none; }
+  .btn-solid:hover { background:var(--brown); transform:translateY(-1px); }
+  .btn-outline { border:1.5px solid var(--dark); color:var(--dark); padding:10px 20px; background:transparent; }
+  .btn-outline:hover { background:var(--dark); color:var(--ivory); }
+
+  .ham { display:none; flex-direction:column; gap:5px; cursor:pointer; }
+  .ham span { width:25px; height:2px; background:var(--dark); border-radius:2px; transition:var(--t); }
+
+  /* HERO */
+  .hero {
+    min-height:100vh; display:flex; align-items:center;
+    background:var(--dark); position:relative; overflow:hidden;
+  }
+  .hero-bg {
+    position:absolute; inset:0;
+    background:linear-gradient(125deg,#120e07 0%,#1e1609 35%,#2d1f0e 65%,#3a2812 100%);
+  }
+  .hero-pattern {
+    position:absolute; inset:0; opacity:1;
+    background-image:radial-gradient(ellipse at 75% 40%, rgba(181,112,58,0.18) 0%, transparent 55%),
+      radial-gradient(ellipse at 15% 70%, rgba(212,137,78,0.1) 0%, transparent 45%);
+  }
+
+  .hero-wrap {
+    position:relative; z-index:2;
+    max-width:1300px; margin:0 auto; padding:120px 40px 100px;
+    display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center; width:100%;
+  }
+
+  .hero-pill {
+    display:inline-flex; align-items:center; gap:8px;
+    background:rgba(181,112,58,0.14); border:1px solid rgba(181,112,58,0.28);
+    color:var(--copper-light); padding:7px 16px; border-radius:40px;
+    font-size:11.5px; letter-spacing:0.16em; text-transform:uppercase; font-weight:600;
+    margin-bottom:26px;
+  }
+  .hero-pill i { width:6px; height:6px; background:var(--copper-light); border-radius:50%; animation:blink 2s infinite; }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.4} }
+
+  .hero h1 {
+    font-size:clamp(44px,5.5vw,76px); color:var(--ivory);
+    font-weight:500; margin-bottom:22px;
+  }
+  .hero h1 em { font-style:italic; color:var(--copper-light); }
+
+  .hero-sub {
+    color:rgba(250,248,245,0.65); font-size:16.5px;
+    max-width:460px; margin-bottom:42px; font-weight:300; line-height:1.85;
+  }
+
+  .hero-ctas { display:flex; gap:14px; flex-wrap:wrap; }
+  .hero-cta-main {
+    background:var(--copper); color:#fff; padding:15px 34px;
+    font-size:13px; font-weight:600; letter-spacing:0.09em; text-transform:uppercase;
+    border-radius:2px; transition:all var(--t);
+  }
+  .hero-cta-main:hover { background:var(--copper-light); transform:translateY(-2px); box-shadow:0 10px 32px rgba(181,112,58,0.38); }
+  .hero-cta-ghost {
+    border:1px solid rgba(250,248,245,0.28); color:var(--ivory);
+    padding:14px 34px; font-size:13px; font-weight:500; letter-spacing:0.07em;
+    text-transform:uppercase; border-radius:2px; transition:all var(--t);
+  }
+  .hero-cta-ghost:hover { background:rgba(250,248,245,0.08); border-color:rgba(250,248,245,0.55); }
+
+  .hero-stats {
+    display:flex; gap:36px; margin-top:52px;
+    padding-top:36px; border-top:1px solid rgba(250,248,245,0.1);
+  }
+  .hstat-n {
+    font-family:'Playfair Display',serif; font-size:36px;
+    font-weight:600; color:var(--copper-light); line-height:1;
+  }
+  .hstat-l { font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase; color:rgba(250,248,245,0.45); margin-top:4px; font-weight:500; }
+
+  /* Hero mosaic */
+  .hero-mosaic {
+    display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr;
+    gap:10px; height:560px;
+  }
+  .hm-main { grid-row:span 2; border-radius:4px; overflow:hidden; }
+  .hm-main img, .hm-sm img { width:100%; height:100%; object-fit:cover; transition:transform 7s ease; }
+  .hero-mosaic:hover .hm-main img, .hero-mosaic:hover .hm-sm img { transform:scale(1.05); }
+  .hm-sm { border-radius:4px; overflow:hidden; }
+
+  /* CATEGORIES */
+  .cats { background:var(--sand); border-bottom:1px solid var(--border); }
+  .cats-inner {
+    max-width:1300px; margin:0 auto; padding:0 40px;
+    display:flex; justify-content:center;
+  }
+  .cat {
+    display:flex; align-items:center; gap:9px; padding:18px 32px;
+    font-size:12.5px; font-weight:600; letter-spacing:0.09em; text-transform:uppercase;
+    color:var(--brown); border-right:1px solid var(--border);
+    transition:all var(--t); cursor:pointer;
+  }
+  .cat:first-child { border-left:1px solid var(--border); }
+  .cat:hover { background:var(--brown); color:var(--ivory); }
+  .cat-i { font-size:17px; }
+
+  /* SECTIONS */
+  .sec { padding:96px 0; }
+  .wrap { max-width:1300px; margin:0 auto; padding:0 40px; }
+
+  .sec-hdr { text-align:center; margin-bottom:60px; }
+  .tag {
+    display:inline-block; font-size:11px; letter-spacing:0.2em;
+    text-transform:uppercase; color:var(--copper); font-weight:600;
+    padding:5px 14px; border:1px solid rgba(181,112,58,0.28); border-radius:40px; margin-bottom:14px;
+  }
+  .sec-hdr h2 { font-size:clamp(30px,3.8vw,50px); font-weight:500; color:var(--dark); margin-bottom:18px; }
+  .sec-hdr h2 em { font-style:italic; color:var(--copper); }
+  .divider { width:52px; height:2px; background:linear-gradient(90deg,var(--copper),var(--copper-light)); margin:0 auto; }
+
+  /* ABOUT */
+  .about { background:var(--ivory); }
+  .ab-grid { display:grid; grid-template-columns:1fr 1fr; gap:76px; align-items:center; }
+  .ab-img { position:relative; border-radius:4px; overflow:hidden; box-shadow:var(--shadow-lg); }
+  .ab-img img { width:100%; height:540px; object-fit:cover; transition:transform var(--t); }
+  .ab-img:hover img { transform:scale(1.04); }
+  .ab-badge {
+    position:absolute; top:28px; right:-18px;
+    background:var(--dark); color:var(--ivory);
+    padding:16px 22px; text-align:center; box-shadow:var(--shadow); border-radius:4px;
+  }
+  .ab-badge .n { font-family:'Playfair Display',serif; font-size:38px; font-weight:600; color:var(--copper-light); line-height:1; }
+  .ab-badge .l { font-size:10.5px; letter-spacing:0.1em; text-transform:uppercase; color:rgba(250,248,245,0.55); margin-top:4px; }
+  .ab-accent { position:absolute; bottom:-16px; right:-16px; width:120px; height:120px; background:var(--copper); border-radius:4px; z-index:-1; }
+
+  .ab-txt .tag { display:inline-block; }
+  .ab-txt h2 { font-size:clamp(26px,3.2vw,44px); font-weight:500; margin-bottom:26px; color:var(--dark); text-align:left; }
+  .ab-txt h2 em { font-style:italic; color:var(--copper); }
+  .ab-txt p { font-size:15.5px; color:#5a5248; line-height:1.92; margin-bottom:18px; font-weight:300; }
+  .ab-txt a { color:var(--copper); font-weight:500; border-bottom:1px solid rgba(181,112,58,0.3); transition:border-color var(--t); }
+  .ab-txt a:hover { border-color:var(--copper); }
+  .ab-chips { display:flex; gap:22px; margin-top:30px; flex-wrap:wrap; }
+  .chip {
+    display:flex; align-items:center; gap:8px;
+    font-size:12.5px; font-weight:600; letter-spacing:0.04em; color:var(--brown);
+  }
+  .chip::before { content:'✓'; width:22px; height:22px; background:rgba(181,112,58,0.1); color:var(--copper); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:800; flex-shrink:0; }
+
+  /* PRODUCTS */
+  .products { background:var(--mist); }
+  .pg { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+
+  .pc {
+    background:var(--white); border-radius:4px; overflow:hidden;
+    border:1px solid var(--border); transition:all var(--t); cursor:pointer;
+  }
+  .pc:hover { box-shadow:var(--shadow); transform:translateY(-4px); }
+  .pc-img { position:relative; overflow:hidden; aspect-ratio:4/3; }
+  .pc-img img { width:100%; height:100%; object-fit:cover; transition:transform var(--t); }
+  .pc:hover .pc-img img { transform:scale(1.07); }
+  .pc-ov {
+    position:absolute; inset:0; background:rgba(24,22,15,0.48);
+    display:flex; align-items:center; justify-content:center;
+    opacity:0; transition:opacity var(--t);
+  }
+  .pc:hover .pc-ov { opacity:1; }
+  .pc-ov a {
+    background:var(--ivory); color:var(--dark); padding:11px 22px;
+    font-size:11.5px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;
+    border-radius:2px; transition:all 0.2s;
+  }
+  .pc-ov a:hover { background:var(--copper); color:#fff; }
+  .pc-info { padding:18px; }
+  .pc-cat { font-size:10px; letter-spacing:0.15em; text-transform:uppercase; color:var(--copper); font-weight:600; margin-bottom:5px; }
+  .pc-name { font-family:'Playfair Display',serif; font-size:17px; font-weight:600; color:var(--dark); line-height:1.3; margin-bottom:8px; }
+  .pc-lbl { display:inline-block; background:rgba(125,148,114,0.12); color:var(--sage); font-size:10px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; padding:3px 10px; border-radius:40px; }
+
+  /* CTA BAND */
+  .cta-band { background:linear-gradient(130deg,var(--dark) 0%,var(--brown) 100%); position:relative; overflow:hidden; }
+  .cta-band::before {
+    content:''; position:absolute; inset:0;
+    background:url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23b5703a' fill-opacity='0.05'%3E%3Cpath d='M28 0v56M0 28h56' stroke='%23b5703a' stroke-opacity='0.05' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  .cta-cnt { max-width:1300px; margin:0 auto; padding:76px 40px; text-align:center; position:relative; }
+  .cta-cnt h2 { font-size:clamp(30px,4.2vw,54px); color:var(--ivory); font-weight:500; margin-bottom:18px; }
+  .cta-cnt h2 em { font-style:italic; color:var(--copper-light); }
+  .cta-cnt p { color:rgba(250,248,245,0.68); font-size:16.5px; max-width:520px; margin:0 auto 38px; font-weight:300; line-height:1.8; }
+  .cta-btns { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  .cta-lt { background:var(--ivory); color:var(--dark); padding:15px 38px; font-size:13px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; border-radius:2px; transition:all var(--t); }
+  .cta-lt:hover { background:var(--copper-light); color:#fff; }
+  .cta-gh { border:1.5px solid rgba(250,248,245,0.35); color:var(--ivory); padding:14px 38px; font-size:13px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; border-radius:2px; transition:all var(--t); }
+  .cta-gh:hover { background:rgba(250,248,245,0.1); border-color:rgba(250,248,245,0.65); }
+
+  /* TESTIMONIALS */
+  .testi { background:var(--white); }
+  .carousel-box { position:relative; overflow:hidden; }
+  .c-track { display:flex; gap:22px; transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94); }
+
+  .rc {
+    flex:0 0 calc(33.333% - 15px);
+    background:var(--mist); border:1px solid var(--border); border-radius:4px;
+    padding:34px; transition:all var(--t);
+  }
+  .rc:hover { box-shadow:var(--shadow); transform:translateY(-3px); }
+  .rc-q { font-family:'Playfair Display',serif; font-size:52px; color:var(--copper); line-height:1; margin-bottom:14px; opacity:0.35; }
+  .rc-stars { display:flex; gap:3px; margin-bottom:14px; }
+  .rc-stars span { color:#d4a843; font-size:15px; }
+  .rc-txt { font-size:14.5px; color:#635a52; line-height:1.82; margin-bottom:22px; font-weight:300; font-style:italic; }
+  .reviewer { display:flex; align-items:center; gap:12px; border-top:1px solid var(--border); padding-top:18px; }
+  .rv-av { width:42px; height:42px; border-radius:50%; background:var(--copper); display:flex; align-items:center; justify-content:center; font-family:'Playfair Display',serif; font-size:18px; color:#fff; font-weight:600; flex-shrink:0; }
+  .rv-name { font-weight:600; font-size:13.5px; color:var(--dark); }
+  .rv-loc { font-size:11.5px; color:#9a8e85; margin-top:2px; }
+  .rv-src { margin-left:auto; font-size:9.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--sage); font-weight:600; background:rgba(125,148,114,0.1); padding:3px 9px; border-radius:40px; white-space:nowrap; }
+
+  .c-ctrl { display:flex; align-items:center; justify-content:center; gap:10px; margin-top:44px; }
+  .c-btn { width:46px; height:46px; border:1.5px solid var(--border); background:var(--white); border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer; font-size:17px; color:var(--dark); transition:all var(--t); }
+  .c-btn:hover { background:var(--copper); color:#fff; border-color:var(--copper); }
+  .c-dots { display:flex; gap:7px; }
+  .dot { width:7px; height:7px; border-radius:50%; background:var(--border); cursor:pointer; transition:all var(--t); }
+  .dot.active { background:var(--copper); width:22px; border-radius:4px; }
+
+  /* ABOUT 2 */
+  .about2 { background:var(--mist); }
+  .ab2-grid { display:grid; grid-template-columns:1fr 1fr; gap:76px; align-items:center; }
+
+  /* WHY */
+  .why { background:var(--dark); }
+  .why .sec-hdr h2 { color:var(--ivory); }
+  .why .tag { color:var(--copper-light); border-color:rgba(181,112,58,0.25); }
+  .why-g { display:grid; grid-template-columns:repeat(4,1fr); gap:2px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.07); border-radius:4px; overflow:hidden; }
+  .wi { background:rgba(24,22,15,0.55); padding:42px 28px; text-align:center; transition:background var(--t); position:relative; overflow:hidden; }
+  .wi::after { content:''; position:absolute; bottom:0; left:50%; transform:translateX(-50%); width:0; height:3px; background:var(--copper); transition:width var(--t); }
+  .wi:hover { background:rgba(181,112,58,0.07); }
+  .wi:hover::after { width:55%; }
+  .wi-ico { width:60px; height:60px; background:rgba(181,112,58,0.1); border:1px solid rgba(181,112,58,0.18); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:26px; margin:0 auto 22px; transition:all var(--t); }
+  .wi:hover .wi-ico { background:rgba(181,112,58,0.18); transform:scale(1.1); }
+  .wi h3 { font-size:19px; font-weight:600; color:var(--ivory); margin-bottom:10px; }
+  .wi p { font-size:13.5px; color:rgba(250,248,245,0.5); line-height:1.8; font-weight:300; }
+
+  /* CTA 2 */
+  .cta2-wrap { max-width:1300px; margin:0 auto; padding:76px 40px; display:grid; grid-template-columns:1fr auto; gap:40px; align-items:center; }
+  .cta2-wrap h2 { font-size:clamp(26px,3.2vw,44px); color:var(--ivory); font-weight:500; margin-bottom:10px; }
+  .cta2-wrap h2 em { font-style:italic; color:var(--copper-light); }
+  .cta2-wrap p { color:rgba(250,248,245,0.6); font-size:15.5px; font-weight:300; line-height:1.7; }
+  .cta2-btns { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+
+  /* NAP */
+  .nap { background:var(--ivory); }
+  .nap-g { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start; }
+  .nap-info h3 { font-family:'Playfair Display',serif; font-size:22px; font-weight:600; color:var(--dark); margin-bottom:28px; padding-bottom:14px; border-bottom:1px solid var(--border); }
+  .nd { display:flex; gap:14px; align-items:flex-start; margin-bottom:22px; }
+  .nd-ic { width:38px; height:38px; background:rgba(181,112,58,0.1); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:15px; flex-shrink:0; }
+  .nd-txt strong { display:block; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--copper); font-weight:600; margin-bottom:3px; }
+  .nd-txt span { font-size:14.5px; color:var(--dark); line-height:1.5; }
+  .nd-txt a { color:var(--copper); transition:opacity var(--t); }
+  .nd-txt a:hover { opacity:0.75; }
+  .hrs-g { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-top:6px; }
+  .hr { display:flex; justify-content:space-between; font-size:12.5px; padding:5px 0; border-bottom:1px solid rgba(74,53,32,0.07); color:var(--dark); }
+  .hr .d { font-weight:500; }
+  .hr .t { color:#7a6e65; }
+  .nap-social { display:flex; gap:10px; margin-top:26px; }
+  .sl { width:38px; height:38px; background:var(--dark); color:var(--ivory); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:13px; transition:all var(--t); font-weight:700; }
+  .sl:hover { background:var(--copper); transform:translateY(-2px); }
+  .map-box { border-radius:4px; overflow:hidden; box-shadow:var(--shadow); border:1px solid var(--border); }
+  .map-box iframe { display:block; }
+
+  /* FAQs */
+  .faqs { background:var(--mist); }
+  .faq-g { display:grid; grid-template-columns:1fr 1fr; gap:14px; max-width:1060px; margin:0 auto; }
+  .faq { background:var(--ivory); border:1px solid var(--border); border-radius:4px; overflow:hidden; transition:box-shadow var(--t); }
+  .faq:hover { box-shadow:var(--shadow); }
+  .fq { padding:20px 22px; display:flex; align-items:center; justify-content:space-between; gap:14px; cursor:pointer; font-size:14.5px; font-weight:600; color:var(--dark); transition:color var(--t); user-select:none; }
+  .fq:hover, .faq.open .fq { color:var(--copper); }
+  .ft { width:26px; height:26px; background:rgba(181,112,58,0.1); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:14px; color:var(--copper); transition:all var(--t); }
+  .faq.open .ft { background:var(--copper); color:#fff; transform:rotate(45deg); }
+  .fa { max-height:0; overflow:hidden; transition:max-height 0.4s ease,padding 0.3s ease; padding:0 22px; font-size:13.5px; color:#6a5e55; line-height:1.82; font-weight:300; }
+  .faq.open .fa { max-height:200px; padding:0 22px 18px; }
+
+  /* FOOTER */
+  footer { background:var(--dark); color:var(--ivory); }
+  .ft-main { max-width:1300px; margin:0 auto; padding:76px 40px 56px; display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:56px; }
+  .ft-brand img { height:46px; width:auto; margin-bottom:18px; filter:brightness(2); }
+  .ft-brand p { font-size:13.5px; color:rgba(250,248,245,0.5); line-height:1.8; font-weight:300; margin-bottom:22px; }
+  .ft-social { display:flex; gap:9px; }
+  .ft-social a { width:34px; height:34px; border:1px solid rgba(250,248,245,0.18); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; color:rgba(250,248,245,0.55); transition:all var(--t); font-weight:700; }
+  .ft-social a:hover { background:var(--copper); border-color:var(--copper); color:#fff; }
+  .ft-col h4 { font-size:12px; letter-spacing:0.13em; text-transform:uppercase; color:var(--copper-light); font-weight:600; margin-bottom:22px; font-family:'Outfit',sans-serif; }
+  .ft-col ul { list-style:none; }
+  .ft-col ul li { margin-bottom:9px; }
+  .ft-col ul li a { font-size:13.5px; color:rgba(250,248,245,0.5); transition:color var(--t); font-weight:300; }
+  .ft-col ul li a:hover { color:var(--copper-light); }
+  .fhr { display:flex; justify-content:space-between; font-size:12.5px; color:rgba(250,248,245,0.5); padding:4px 0; border-bottom:1px solid rgba(250,248,245,0.05); font-weight:300; }
+  .ft-btm { border-top:1px solid rgba(250,248,245,0.09); padding:22px 40px; display:flex; justify-content:space-between; align-items:center; gap:16px; max-width:1300px; margin:0 auto; font-size:12.5px; color:rgba(250,248,245,0.32); }
+  .ft-btm a { color:rgba(250,248,245,0.5); transition:color var(--t); }
+  .ft-btm a:hover { color:var(--copper-light); }
+
+  /* BACK TO TOP */
+  .btt { position:fixed; bottom:30px; right:30px; width:46px; height:46px; background:var(--copper); color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:19px; box-shadow:0 6px 22px rgba(181,112,58,0.38); cursor:pointer; opacity:0; pointer-events:none; transition:all var(--t); z-index:999; text-decoration:none; }
+  .btt.visible { opacity:1; pointer-events:all; }
+  .btt:hover { background:var(--brown); transform:translateY(-3px); }
+
+  /* REVEAL */
+  .reveal { opacity:0; transform:translateY(22px); transition:opacity 0.68s ease,transform 0.68s ease; }
+  .reveal.visible { opacity:1; transform:translateY(0); }
+
+  /* RESPONSIVE */
+  @media(max-width:1100px) {
+    .pg { grid-template-columns:repeat(3,1fr); }
+    .why-g { grid-template-columns:repeat(2,1fr); }
+    .ft-main { grid-template-columns:1fr 1fr; }
+  }
+  @media(max-width:860px) {
+    .hdr { padding:0 24px; }
+    nav { display:none; }
+    .ham { display:flex; }
+    .hero-wrap { grid-template-columns:1fr; gap:36px; padding:100px 24px 76px; }
+    .hero-mosaic { height:320px; }
+    .ab-grid,.ab2-grid,.nap-g { grid-template-columns:1fr; gap:36px; }
+    .ab-badge { right:12px; }
+    .pg { grid-template-columns:repeat(2,1fr); }
+    .why-g { grid-template-columns:1fr 1fr; }
+    .cta2-wrap { grid-template-columns:1fr; text-align:center; }
+    .faq-g { grid-template-columns:1fr; }
+    .ft-main { grid-template-columns:1fr 1fr; gap:36px; padding:56px 24px 36px; }
+    .ft-btm { flex-direction:column; text-align:center; }
+    .wrap { padding:0 24px; }
+    .cats-inner { overflow-x:auto; justify-content:flex-start; padding:0 24px; }
+    .cat { white-space:nowrap; flex-shrink:0; }
+    .rc { flex:0 0 100%; }
+  }
+  @media(max-width:560px) {
+    .pg { grid-template-columns:1fr; }
+    .why-g { grid-template-columns:1fr; }
+    .ft-main { grid-template-columns:1fr; }
+    .hero-mosaic { display:none; }
+    .ab-img img { height:360px; }
+    .hero-stats { gap:20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Announcement -->
+<div class="ann">
+  🚚 Free delivery on orders over $500 &nbsp;·&nbsp; Serving <strong>Massachusetts & Connecticut</strong> since 2007 &nbsp;·&nbsp; 756 State St, Springfield, MA
+</div>
+
+<!-- HEADER -->
+<header id="hdr">
+  <div class="hdr">
+    <a href="https://dreamdecor.com/" class="logo" aria-label="Dream Decor Springfield">
+      <img src="https://dreamdecor.com/cdn/shop/files/Screenshot_2025-03-12_at_10.53.46_PM-removebg-preview.png?v=1741802198&width=560" alt="Dream Decor Springfield Furniture Shop Logo"/>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#why">Why Us</a>
+      <a href="#faqs">FAQs</a>
+      <a href="#nap">Contact</a>
+    </nav>
+    <div class="hdr-right">
+      <a href="tel:+14137470300" class="btn btn-outline">☎ (413) 747-0300</a>
+      <a href="https://dreamdecor.com/" class="btn btn-solid" target="_blank" rel="noopener">Shop Online</a>
+    </div>
+    <div class="ham" id="ham" role="button" tabindex="0" aria-label="Open menu"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" aria-label="Hero Section">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-wrap">
+    <div style="animation:fadeUp 0.9s ease both;">
+      <div class="hero-pill"><i></i>Est. 2007 · Springfield, MA</div>
+      <h1>Seats That Define Your <em>Dining Experience</em></h1>
+      <p class="hero-sub">From elegant velvet dining chairs to timeless wood designs — Dream Decor brings style, comfort, and quality craftsmanship to every table in your home.</p>
+      <div class="hero-ctas">
+        <a href="https://dreamdecor.com/collections/dining-chairs" class="hero-cta-main" target="_blank" rel="noopener">Shop Dining Chairs</a>
+        <a href="tel:+14137470300" class="hero-cta-ghost">Call Our Showroom</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hstat-n">18+</div><div class="hstat-l">Years in Business</div></div>
+        <div><div class="hstat-n">5K+</div><div class="hstat-l">Families Served</div></div>
+        <div><div class="hstat-n">2</div><div class="hstat-l">States Covered</div></div>
+      </div>
+    </div>
+    <div class="hero-mosaic" style="animation:fadeIn 1.1s 0.3s ease both;">
+      <div class="hm-main">
+        <img src="https://dreamdecor.com/cdn/shop/files/NeymortonDiningChair_0000_D618-01_2_62031a57-a1b8-49dd-8207-58d7967f9425.jpg?v=1750742191&width=500" alt="Neymorton Dining Chair at Dream Decor Springfield"/>
+      </div>
+      <div class="hm-sm">
+        <img src="https://dreamdecor.com/cdn/shop/files/Meridian_2023-06-08T00_09_22.111125_ckcwuoadrl.jpg?v=1722898530&width=500" alt="Nikki Pink Velvet Dining Chair"/>
+      </div>
+      <div class="hm-sm">
+        <img src="https://dreamdecor.com/cdn/shop/files/NapaChair1.jpg?v=1748893896&width=500" alt="Napa Dining Chair"/>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+@keyframes fadeUp { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+</style>
+
+<!-- CATEGORIES -->
+<div class="cats" aria-label="Product Categories">
+  <div class="cats-inner">
+    <a href="https://dreamdecor.com/" class="cat" target="_blank" rel="noopener"><span class="cat-i">🛋️</span>Living Room</a>
+    <a href="https://dreamdecor.com/collections/dining-chairs" class="cat" target="_blank" rel="noopener"><span class="cat-i">🍽️</span>Dining Room</a>
+    <a href="https://dreamdecor.com/" class="cat" target="_blank" rel="noopener"><span class="cat-i">🛏️</span>Bedroom</a>
+    <a href="https://dreamdecor.com/" class="cat" target="_blank" rel="noopener"><span class="cat-i">💤</span>Mattresses</a>
+    <a href="https://dreamdecor.com/" class="cat" target="_blank" rel="noopener"><span class="cat-i">🏠</span>Rugs</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec about" id="about" aria-labelledby="ab-h">
+  <div class="wrap">
+    <div class="ab-grid reveal">
+      <div class="ab-img">
+        <img src="https://lh3.googleusercontent.com/p/AF1QipNSZqixYnk1GORBlxLgOzk6I4QiVenJJVqYjZQN=w243-h244-n-k-no-nu" alt="Dining chair set displayed in Dream Decor Springfield showroom"/>
+        <div class="ab-badge"><div class="n">18+</div><div class="l">Years of Trust</div></div>
+        <div class="ab-accent"></div>
+      </div>
+      <div class="ab-txt">
+        <span class="tag">Our Story</span>
+<h2 id="ab-h">A Springfield Family Passionate About <em>Beautiful Homes</em></h2>
+
+<p>Since opening our doors in 2007, Dream Decor has been the go-to furniture destination for families across Massachusetts and Connecticut who want quality, style, and honest value all under one roof. Our showroom at 756 State St, Springfield was built on the belief that every family deserves a beautiful, comfortable home — regardless of budget. From stunning <a href="https://dreamdecor.com/collections/dining-chairs" rel="dofollow" title="Modern Dining Chair for Sale">Modern Dining Chair for Sale</a> to complete bedroom suites, every piece we carry has been thoughtfully selected for its craftsmanship, durability, and design. Our knowledgeable team brings real passion to helping you find furniture that fits your space, your lifestyle, and your vision perfectly — every single time.</p>
+<p>What truly sets Dream Decor apart is the personal touch we bring to every customer interaction. Unlike large chain retailers, we're a family-owned business where the people who greet you in our showroom genuinely care about your experience and the choices you make. Over the past 18 years, we've helped thousands of families across Springfield, Chicopee, Holyoke, and beyond create dining rooms, living spaces, and bedrooms that feel truly like home. Our collection spans a wide spectrum of styles — from classic traditional to sleek contemporary — and our team is always available to guide you toward the pieces that will make your space complete. When you shop at Dream Decor, you're not just buying furniture — you're investing in a home you'll love for years to come.</p>
+        <div class="ab-chips">
+          <div class="chip">Family-Owned</div>
+          <div class="chip">Since 2007</div>
+          <div class="chip">MA & CT Delivery</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="sec products" id="products" aria-labelledby="prod-h">
+  <div class="wrap">
+    <div class="sec-hdr reveal">
+      <span class="tag">Our Collection</span>
+      <h2 id="prod-h">Dining Chairs Crafted for <em>Style & Comfort</em></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="pg">
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/NeymortonDiningChair_0000_D618-01_2_62031a57-a1b8-49dd-8207-58d7967f9425.jpg?v=1750742191&width=500" alt="Neymorton Dining Chair"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dining-chairs" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dining Chairs</div>
+          <div class="pc-name">Neymorton Dining Chair</div>
+          <span class="pc-lbl">New Arrival</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/MeridianBrandyDiningChair_0013_19400-1.jpg?v=1749930735&width=500" alt="Meridian Brandy Dining Chair"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dining-chairs" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dining Chairs</div>
+          <div class="pc-name">Meridian Brandy Dining Chair</div>
+          <span class="pc-lbl">Best Seller</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/NapaChair1.jpg?v=1748893896&width=500" alt="Napa Dining Chair"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dining-chairs" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dining Chairs</div>
+          <div class="pc-name">Napa Dining Chair</div>
+          <span class="pc-lbl">Popular</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/535476_2.jpg?v=1724948347&width=500" alt="Dyane Chair Black"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dining-chairs" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dining Chairs</div>
+          <div class="pc-name">Dyane Chair Black</div>
+          <span class="pc-lbl">Trending</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/193762.b.jpg?v=1724865567&width=500" alt="Coaster Furniture Dining Chair"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dining-chairs" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dining Chairs</div>
+          <div class="pc-name">Coaster Furniture Dining Chair</div>
+          <span class="pc-lbl">Featured</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/Meridian_2023-06-08T00_09_22.111125_ckcwuoadrl.jpg?v=1722898530&width=500" alt="Nikki Pink Velvet Dining Chair"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dining-chairs" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dining Chairs</div>
+          <div class="pc-name">Nikki Pink Velvet Dining Chair</div>
+          <span class="pc-lbl">Editor's Pick</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/Meridian_2023-06-08T00_09_21.124518_tkvaflzgfy.jpg?v=1722898487&width=500" alt="Nikki Green Velvet Dining Chair"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dining-chairs" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dining Chairs</div>
+          <div class="pc-name">Nikki Green Velvet Dining Chair</div>
+          <span class="pc-lbl">New Arrival</span>
+        </div>
+      </div>
+
+    </div>
+    <div style="text-align:center;margin-top:48px;">
+      <a href="https://dreamdecor.com/collections/dining-chairs" class="btn btn-solid" target="_blank" rel="noopener" style="display:inline-block;padding:15px 42px;font-size:13px;">View All Dining Chairs</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA 1 -->
+<div class="cta-band" aria-label="Call to Action">
+  <div class="cta-cnt reveal">
+    <h2>Elevate Every <em>Meal Together</em></h2>
+    <p>The right dining chair transforms an ordinary meal into a memorable moment. Visit our Springfield showroom or order online — quality seating is just a click or a visit away.</p>
+    <div class="cta-btns">
+      <a href="https://dreamdecor.com/collections/dining-chairs" class="cta-lt" target="_blank" rel="noopener">Shop Dining Chairs</a>
+      <a href="https://www.google.com/maps?cid=2053204815858447116" class="cta-gh" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="sec testi" id="testimonials" aria-labelledby="testi-h">
+  <div class="wrap">
+    <div class="sec-hdr reveal">
+      <span class="tag">Customer Reviews</span>
+      <h2 id="testi-h">Real Families, Real <em>Happy Homes</em></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="carousel-box reveal">
+      <div class="c-track" id="cTrack">
+
+        <div class="rc">
+          <div class="rc-q">"</div>
+          <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rc-txt">We purchased a full dining chair set from Dream Decor and couldn't be happier. The quality is exceptional, the staff helped us choose the perfect style for our dining room, and delivery was smooth. Our family gathers around the table every night and loves it — this store is truly special.</p>
+          <div class="reviewer">
+            <div class="rv-av">L</div>
+            <div><div class="rv-name">Laura Mitchell</div><div class="rv-loc">Springfield, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rc-q">"</div>
+          <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rc-txt">Dream Decor is hands down the best furniture store in Western Mass. I bought the Nikki velvet dining chairs and they look absolutely gorgeous. The showroom team was patient and knowledgeable, and they never pressured me. I'll be coming back for my bedroom set soon!</p>
+          <div class="reviewer">
+            <div class="rv-av">C</div>
+            <div><div class="rv-name">Carlos Rivera</div><div class="rv-loc">Chicopee, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rc-q">"</div>
+          <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rc-txt">I renovated my entire dining room with pieces from Dream Decor and the results are stunning. Their selection of dining chairs is incredible — I found exactly what I envisioned. The staff treated me like family, not a transaction. 18 years in Springfield for a reason — they're the real deal.</p>
+          <div class="reviewer">
+            <div class="rv-av">P</div>
+            <div><div class="rv-name">Patricia Chen</div><div class="rv-loc">Hartford, CT</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rc-q">"</div>
+          <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rc-txt">From the moment I walked in, I was welcomed warmly. I was looking for matching dining chairs and a table, and the team helped me put together a setup that looks like it belongs in a magazine. Delivery was professional, fast, and careful. Dream Decor has earned a customer for life.</p>
+          <div class="reviewer">
+            <div class="rv-av">A</div>
+            <div><div class="rv-name">Anthony Brooks</div><div class="rv-loc">Holyoke, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rc-q">"</div>
+          <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rc-txt">We've been shopping at Dream Decor for over eight years now and every experience has been outstanding. Their dining furniture collection is always fresh and stylish, and prices are always fair. The family who runs this store genuinely cares about making your home beautiful. Highly recommend to everyone in the area.</p>
+          <div class="reviewer">
+            <div class="rv-av">S</div>
+            <div><div class="rv-name">Sandra & Mike O'Brien</div><div class="rv-loc">West Springfield, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rc-q">"</div>
+          <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rc-txt">Ordered the Napa Dining Chairs and a matching rug from Dream Decor's website — the whole process was easy and the items arrived in perfect condition. They look even better in person than in the photos. Great customer service when I had a question about my order. Will definitely shop here again!</p>
+          <div class="reviewer">
+            <div class="rv-av">T</div>
+            <div><div class="rv-name">Tanya Okafor</div><div class="rv-loc">Agawam, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rc-q">"</div>
+          <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rc-txt">Moved into a new home and needed a complete dining room overhaul. Dream Decor was a one-stop solution. Their team helped me visualize how different chair styles would complement my table and wall colors. The Meridian Brandy chairs I chose are absolutely gorgeous and held up beautifully with three kids at the table!</p>
+          <div class="reviewer">
+            <div class="rv-av">R</div>
+            <div><div class="rv-name">Rosa Fernandez</div><div class="rv-loc">Longmeadow, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="c-ctrl">
+      <button class="c-btn" id="prevB" aria-label="Previous">←</button>
+      <div class="c-dots" id="cDots"></div>
+      <button class="c-btn" id="nextB" aria-label="Next">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT 2 -->
+<section class="sec about2" id="about2" aria-labelledby="ab2-h">
+  <div class="wrap">
+    <div class="ab2-grid reveal">
+      <div class="ab-txt">
+        <span class="tag">Visit Our Showroom</span>
+        <h2 id="ab2-h">Your Trusted Furniture Partner <em>Right Here in Springfield</em></h2>
+        <p>Step through the doors of <a href="https://www.google.com/maps?cid=2053204815858447116" rel="dofollow" title="Dream Decor Springfield">Dream Decor Springfield</a> and you'll quickly understand why so many families keep coming back. Located at 756 State St in the heart of Springfield, our showroom is a carefully curated space where you can experience every piece of furniture in person — run your hand along the upholstery, test the comfort of a seat, and see exactly how a chair's color will work with your décor. Unlike browsing online alone, visiting our showroom gives you the advantage of our team's personalized guidance and a tactile experience that photos simply cannot replicate. We've designed our space to inspire you while making the selection process relaxed, enjoyable, and genuinely exciting.</p>
+        <p>Convenience is core to our commitment at Dream Decor. Open seven days a week, our Springfield showroom welcomes both walk-in visitors and those who prefer to browse our online furniture store before making a decision. We proudly deliver to homes across Springfield, West Springfield, Chicopee, Holyoke, Agawam, Longmeadow, and throughout Western Massachusetts and Connecticut. Our white-glove delivery team takes the stress out of moving day by handling, transporting, and positioning your furniture with the utmost care. Whether you're outfitting a brand-new dining room or replacing a single tired chair, the team at Dream Decor is here to make your home feel extraordinary.</p>
+        <div class="ab-chips">
+          <div class="chip">7 Days Open</div>
+          <div class="chip">Online Store</div>
+          <div class="chip">White-Glove Delivery</div>
+        </div>
+      </div>
+      <div class="ab-img">
+        <img src="https://lh3.googleusercontent.com/p/AF1QipPtP4bF5-Eecua_-jtSitlJfXU74f7P-qVvlGoP=w243-h203-n-k-no-nu" alt="Dream Decor Springfield furniture showroom" style="height:540px;object-fit:cover;width:100%;"/>
+        <div class="ab-badge" style="right:auto;left:-18px;">
+          <div class="n">7</div>
+          <div class="l">Days a Week</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="sec why" id="why" aria-labelledby="why-h">
+  <div class="wrap">
+    <div class="sec-hdr reveal">
+      <span class="tag">Our Advantage</span>
+      <h2 id="why-h">Why Springfield Families <em>Choose Dream Decor</em></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="why-g reveal">
+      <div class="wi">
+        <div class="wi-ico">🏡</div>
+        <h3>Family-Owned Since 2007</h3>
+        <p>As a local family business, we bring sincerity, integrity, and genuine care to every customer relationship — values that chain retailers simply cannot replicate. Your home matters to us because it matters to you.</p>
+      </div>
+      <div class="wi">
+        <div class="wi-ico">💎</div>
+        <h3>Unmatched Quality & Value</h3>
+        <p>Every dining chair and furniture piece in our showroom passes a rigorous quality check. We source from trusted manufacturers and offer a wide price range, so outstanding craftsmanship is always within reach.</p>
+      </div>
+      <div class="wi">
+        <div class="wi-ico">🚚</div>
+        <h3>MA & CT Professional Delivery</h3>
+        <p>Our reliable delivery service covers Massachusetts and Connecticut. We bring your furniture safely to your door, place it exactly where you want it, and leave your home tidy — every single time.</p>
+      </div>
+      <div class="wi">
+        <div class="wi-ico">🎨</div>
+        <h3>Personalized Design Advice</h3>
+        <p>Our experienced team doubles as your personal style consultants. Whether you need help matching chair finishes to your floors or coordinating colors across a room, we'll guide you to a space you'll truly love.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA 2 -->
+<div class="cta-band" aria-label="Visit Us CTA">
+  <div class="cta2-wrap reveal">
+    <div>
+      <h2>Visit Our Showroom <em>Today</em></h2>
+      <p>Open 7 days a week at 756 State St, Springfield. Come explore our dining chair collection in person and let our team help you build the dining room of your dreams.</p>
+    </div>
+    <div class="cta2-btns">
+      <a href="tel:+14137470300" class="cta-lt">☎ Call Now</a>
+      <a href="https://www.google.com/maps?cid=2053204815858447116" class="cta-gh" target="_blank" rel="noopener">📍 Directions</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAP -->
+<section class="sec nap" id="nap" aria-labelledby="nap-h">
+  <div class="wrap">
+    <div class="sec-hdr reveal">
+      <span class="tag">Find Us</span>
+      <h2 id="nap-h">Our Business <em>Details</em></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="nap-g reveal">
+      <div class="nap-info">
+        <h3>Dream Decor Springfield</h3>
+        <div class="nd">
+          <div class="nd-ic">📍</div>
+          <div class="nd-txt"><strong>Address</strong><span>756 State St, Springfield, MA 01109</span></div>
+        </div>
+        <div class="nd">
+          <div class="nd-ic">📞</div>
+          <div class="nd-txt"><strong>Phone</strong><span><a href="tel:+14137470300">(413) 747-0300</a></span></div>
+        </div>
+        <div class="nd">
+          <div class="nd-ic">✉️</div>
+          <div class="nd-txt"><strong>Email</strong><span><a href="mailto:support@dreamdecor.com">support@dreamdecor.com</a></span></div>
+        </div>
+        <div class="nd">
+          <div class="nd-ic">🌐</div>
+          <div class="nd-txt"><strong>Website</strong><span><a href="https://dreamdecor.com/" target="_blank" rel="noopener">dreamdecor.com</a></span></div>
+        </div>
+        <div class="nd" style="align-items:flex-start;">
+          <div class="nd-ic">🕐</div>
+          <div class="nd-txt" style="flex:1;">
+            <strong>Business Hours</strong>
+            <div class="hrs-g">
+              <div class="hr"><span class="d">Monday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Tuesday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Wednesday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Thursday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Friday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Saturday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Sunday</span><span class="t">11 AM – 5 PM</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="nap-social">
+          <a href="https://www.facebook.com/dreamdecorMA/" target="_blank" rel="noopener" class="sl" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/dreamdecorma/" target="_blank" rel="noopener" class="sl" aria-label="Instagram">in</a>
+          <a href="https://www.linkedin.com/company/dreamdecorma" target="_blank" rel="noopener" class="sl" aria-label="LinkedIn">Li</a>
+        </div>
+      </div>
+      <div>
+        <div class="map-box">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2470.3783002757964!2d-72.56651!3d42.111128099999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e6e7a87e0540b7%3A0x1c7e72e6d45d330c!2sDream%20Decor%20Springfield!5e1!3m2!1sen!2sca!4v1773670160724!5m2!1sen!2sca" width="100%" height="480" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Dream Decor Springfield Map"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQs -->
+<section class="sec faqs" id="faqs" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="sec-hdr reveal">
+      <span class="tag">Need Answers?</span>
+      <h2 id="faq-h">Frequently Asked <em>Questions</em></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="faq-g reveal">
+
+      <div class="faq">
+        <div class="fq">Where is Dream Decor Springfield located?<div class="ft">+</div></div>
+        <div class="fa">Dream Decor Springfield is located at 756 State St, Springfield, MA 01109. We are easily accessible from surrounding communities including Chicopee, Holyoke, West Springfield, Agawam, and Longmeadow in Western Massachusetts.</div>
+      </div>
+
+      <div class="faq">
+        <div class="fq">What are your showroom hours?<div class="ft">+</div></div>
+        <div class="fa">Our showroom is open Monday through Saturday from 10 AM to 7 PM, and Sunday from 11 AM to 5 PM. We're open every day of the week, so there's always a convenient time to visit and explore our furniture collection in person.</div>
+      </div>
+
+      <div class="faq">
+        <div class="fq">Do you carry a wide selection of dining chairs?<div class="ft">+</div></div>
+        <div class="fa">Yes! Our dining chair collection includes a wide variety of styles, materials, and colors — from classic wood chairs to modern velvet upholstered designs. Whether you prefer something minimalist, traditional, or bold, we have dining chair sets to suit every taste and budget.</div>
+      </div>
+
+      <div class="faq">
+        <div class="fq">Can I purchase furniture online from Dream Decor?<div class="ft">+</div></div>
+        <div class="fa">Absolutely. Our full collection is available to browse and purchase online at dreamdecor.com. Our online store is regularly updated with new arrivals, and you can have your furniture delivered directly to your home throughout Massachusetts and Connecticut.</div>
+      </div>
+
+      <div class="faq">
+        <div class="fq">Do you offer delivery services across Massachusetts?<div class="ft">+</div></div>
+        <div class="fa">Yes, we provide professional furniture delivery throughout Massachusetts and Connecticut. Our delivery teams are experienced, careful, and will place your furniture exactly where you'd like it in your home. Delivery availability and scheduling can be confirmed by calling our showroom directly.</div>
+      </div>
+
+      <div class="faq">
+        <div class="fq">What other types of furniture do you sell besides chairs?<div class="ft">+</div></div>
+        <div class="fa">Dream Decor carries a comprehensive range of furniture including complete dining room sets, living room sofas and sectionals, bedroom furniture, mattresses, and rugs. We are a full-service furniture showroom designed to help you furnish every room in your home beautifully.</div>
+      </div>
+
+      <div class="faq">
+        <div class="fq">Is Dream Decor a family-owned business?<div class="ft">+</div></div>
+        <div class="fa">Yes! Dream Decor has been a family-owned furniture showroom since 2007. Being family-owned means we approach every customer interaction with personal care and genuine commitment to your satisfaction — something we're very proud of after 18+ years serving the Springfield community.</div>
+      </div>
+
+      <div class="faq">
+        <div class="fq">Do you offer financing for furniture purchases?<div class="ft">+</div></div>
+        <div class="fa">We understand that furnishing your home is an investment. Please contact our showroom team directly at (413) 747-0300 or visit us in person to learn about the current payment and financing options we can make available to you. Our team will be happy to find a solution that works for your budget.</div>
+      </div>
+
+      <div class="faq">
+        <div class="fq">What is your return or exchange policy?<div class="ft">+</div></div>
+        <div class="fa">We are committed to your complete satisfaction with every purchase. For information on our return and exchange policies, please contact our support team at support@dreamdecor.com or call us at (413) 747-0300. We handle each case personally to ensure the best possible resolution for you.</div>
+      </div>
+
+      <div class="faq">
+        <div class="fq">How can I contact Dream Decor Springfield?<div class="ft">+</div></div>
+        <div class="fa">You can reach us by phone at (413) 747-0300, by email at support@dreamdecor.com, or visit our showroom at 756 State St, Springfield, MA 01109. We are also active on Facebook, Instagram, and LinkedIn. Our team is always ready to assist with your furniture needs.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer aria-label="Site Footer">
+  <div class="ft-main">
+    <div class="ft-brand">
+      <img src="https://dreamdecor.com/cdn/shop/files/Screenshot_2025-03-12_at_10.53.46_PM-removebg-preview.png?v=1741802198&width=560" alt="Dream Decor Springfield"/>
+      <p>A family-owned furniture showroom in Springfield, MA, serving MA & CT families since 2007. Quality dining chairs, sofas, bedroom sets, mattresses, and rugs at honest prices.</p>
+      <div class="ft-social">
+        <a href="https://www.facebook.com/dreamdecorMA/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/dreamdecorma/" target="_blank" rel="noopener" aria-label="Instagram">in</a>
+        <a href="https://www.linkedin.com/company/dreamdecorma" target="_blank" rel="noopener" aria-label="LinkedIn">Li</a>
+      </div>
+    </div>
+    <div class="ft-col">
+      <h4>Our Products</h4>
+      <ul>
+        <li><a href="https://dreamdecor.com/" target="_blank" rel="noopener">Living Room Furniture</a></li>
+        <li><a href="https://dreamdecor.com/collections/dining-chairs" target="_blank" rel="noopener">Dining Room Furniture</a></li>
+        <li><a href="https://dreamdecor.com/collections/dining-chairs" target="_blank" rel="noopener">Dining Chair Sets</a></li>
+        <li><a href="https://dreamdecor.com/" target="_blank" rel="noopener">Bedroom Furniture</a></li>
+        <li><a href="https://dreamdecor.com/" target="_blank" rel="noopener">Mattresses</a></li>
+        <li><a href="https://dreamdecor.com/" target="_blank" rel="noopener">Rugs</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#products">Our Collection</a></li>
+        <li><a href="#testimonials">Customer Reviews</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#faqs">FAQs</a></li>
+        <li><a href="#nap">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Store Hours</h4>
+      <ul>
+        <li class="fhr"><span>Mon – Sat</span><span>10AM–7PM</span></li>
+        <li class="fhr"><span>Sunday</span><span>11AM–5PM</span></li>
+      </ul>
+      <div style="margin-top:18px;">
+        <div style="font-size:12.5px;color:rgba(250,248,245,0.5);margin-bottom:7px;">📍 756 State St, Springfield, MA 01109</div>
+        <div style="font-size:12.5px;color:rgba(250,248,245,0.5);margin-bottom:6px;">📞 <a href="tel:+14137470300" style="color:var(--copper-light);">(413) 747-0300</a></div>
+        <div style="font-size:12.5px;color:rgba(250,248,245,0.5);">✉️ <a href="mailto:support@dreamdecor.com" style="color:var(--copper-light);">support@dreamdecor.com</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="ft-btm">
+    <span>© 2025 Dream Decor Springfield. All Rights Reserved.</span>
+    <span>Family-Owned Furniture Showroom · Springfield, Massachusetts</span>
+    <span><a href="https://dreamdecor.com/" target="_blank" rel="noopener">dreamdecor.com</a></span>
+  </div>
+</footer>
+
+<a href="#hdr" class="btt" id="btt" aria-label="Back to top">↑</a>
+
+<script>
+  // Header scroll
+  const hdr = document.getElementById('hdr');
+  window.addEventListener('scroll', () => {
+    hdr.classList.toggle('scrolled', window.scrollY > 60);
+    document.getElementById('btt').classList.toggle('visible', window.scrollY > 400);
+  });
+
+  // Hamburger
+  document.getElementById('ham').addEventListener('click', () => {
+    const nav = document.querySelector('nav');
+    const open = nav.style.display === 'flex';
+    Object.assign(nav.style, {
+      display: open ? 'none' : 'flex',
+      position:'absolute', top:'74px', left:'0', right:'0',
+      background:'var(--ivory)', flexDirection:'column',
+      padding:'18px 24px', borderBottom:'1px solid var(--border)',
+      gap:'14px', zIndex:'999'
+    });
+  });
+
+  // Carousel
+  const track = document.getElementById('cTrack');
+  const cards = track.querySelectorAll('.rc');
+  const dotsEl = document.getElementById('cDots');
+  let idx = 0;
+
+  function visCount() {
+    if (window.innerWidth <= 860) return 1;
+    if (window.innerWidth <= 1100) return 2;
+    return 3;
+  }
+
+  function buildDots() {
+    dotsEl.innerHTML = '';
+    const total = Math.ceil(cards.length / visCount());
+    for (let i = 0; i < total; i++) {
+      const d = document.createElement('div');
+      d.className = 'dot' + (i === 0 ? ' active' : '');
+      d.onclick = () => go(i);
+      dotsEl.appendChild(d);
+    }
+  }
+
+  function go(i) {
+    const vc = visCount();
+    const max = Math.ceil(cards.length / vc) - 1;
+    idx = Math.max(0, Math.min(i, max));
+    const w = cards[0].offsetWidth + 22;
+    track.style.transform = `translateX(-${idx * vc * w}px)`;
+    document.querySelectorAll('.dot').forEach((d, j) => d.classList.toggle('active', j === idx));
+  }
+
+  document.getElementById('nextB').onclick = () => { const max = Math.ceil(cards.length / visCount()) - 1; go(idx < max ? idx + 1 : 0); };
+  document.getElementById('prevB').onclick = () => { const max = Math.ceil(cards.length / visCount()) - 1; go(idx > 0 ? idx - 1 : max); };
+
+  let ap = setInterval(() => { const max = Math.ceil(cards.length / visCount()) - 1; go(idx < max ? idx + 1 : 0); }, 5500);
+  track.addEventListener('mouseenter', () => clearInterval(ap));
+  track.addEventListener('mouseleave', () => { ap = setInterval(() => { const max = Math.ceil(cards.length / visCount()) - 1; go(idx < max ? idx + 1 : 0); }, 5500); });
+
+  buildDots();
+  window.addEventListener('resize', () => { buildDots(); go(0); });
+
+  // FAQs
+  document.querySelectorAll('.fq').forEach(q => {
+    q.onclick = () => {
+      const item = q.parentElement;
+      const was = item.classList.contains('open');
+      document.querySelectorAll('.faq').forEach(f => f.classList.remove('open'));
+      if (!was) item.classList.add('open');
+    };
+  });
+
+  // Reveal
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i * 75); obs.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
